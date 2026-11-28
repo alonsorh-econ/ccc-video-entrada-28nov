@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Sala de espera</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}video{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+#s{position:fixed;right:14px;bottom:14px;z-index:2;font:13px system-ui,sans-serif;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:6px 12px;opacity:.35;cursor:pointer}#s:hover{opacity:.9}</style></head>
+<body><video id="v" src="entrada_HD_bucle.mp4" autoplay muted loop playsinline></video><button id="s" type="button">Sonido</button>
+<script>const v=document.getElementById('v'),s=document.getElementById('s');s.onclick=()=>{v.muted=!v.muted;v.play();s.textContent=v.muted?'Sonido':'Silencio'};</script></body></html>
